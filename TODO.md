@@ -3,7 +3,7 @@
 This page tracks tasks to improve the boilerplate. 
 
 ## General Improvements
-- [ ] 
+- [ ] Add more useful UI components
 
 ## Portal Branch ([Link](https://github.com/sfcod/reactjs-boilerplate/tree/portal))
 - [ ] Migrate to RTK-query.
